@@ -70,12 +70,6 @@ Uncharted 4 uses less UI feedback and relies more on character animations.
 
 Dishonored as a stealth game blends UI and immersive elements of feedback.
 
-# Two Tweets
-
-{{< tweet user="alexdnz" id="1500431929388285954" >}}
-
-{{< tweet user="DanaENight" id="1427989681367666700" >}}
-
 # Two Videos
 
 {{< youtube IyKgZ56IGzw >}}

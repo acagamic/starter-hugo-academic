@@ -74,6 +74,3 @@ I recently talked about Weenies on my Instagram. Many games feature weenies as e
 
 # Bonus Video
 {{< youtube P4uPwhSqW8Q >}}
-
-# We still have GUR Book Webinar Tickets on Sale
-{{< tweet user="GamesURbook" id="1479209282843426818" >}}
