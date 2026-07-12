@@ -1,0 +1,11 @@
+{{/*
+  Compatibility shim for Wowchemy v5.8.x–v5.9.0.
+
+  The navbar partial calls `partial "functions/get_logo"` (unprefixed), but the
+  logo helper ships in the `wowchemy-core` module as
+  `wowchemy-core/functions/get_logo`. Without this forwarder, any site that has a
+  logo (assets/media/logo.png or logo.svg) fails to build with
+  `partial "functions/get_logo" not found`. This forwards the call — passing the
+  context ({constraint, size}) through and returning the processed logo resource.
+*/}}
+{{ return (partial "wowchemy-core/functions/get_logo" .) }}

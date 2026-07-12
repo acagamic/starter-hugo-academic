@@ -88,10 +88,6 @@ To create a satisfying and engaging combat experience, it is essential for vide
 
 If you enjoy this newsletter, the best compliment you could pay me would be to share it with others on Twitter (see sharing icons below).
 
-# Three Game UX Tweets
-
-{{< tweet user="PlayStation" id="1255955583326396418" >}}
-
 > Many people ask me:What does a person working in Game UX do?
 > In games you have 3 career paths:
 > - UI Designer
@@ -99,8 +95,6 @@ If you enjoy this newsletter, the best compliment you could pay me would be to s
 > - User Researcher
 > Its the holy trinity of user-centered design
 > This is my attempt at showing you how these responsibilities overlap.
-
-{{< tweet user="ericwbailey" id="1354799434123665414" >}}
 
 # Two Game UX Links
 

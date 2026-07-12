@@ -65,11 +65,3 @@ If you want present complex information to players it is usually best done durin
 ![The scoreboard in League of Legends: Wild Rift has lots of information after the game.](./league-of-legends-wild-rift.png)
 
 ![Gears Tactics presents tactical information on the UI to inform player strategy.](gears-tactics.gif)
-
-# Three Tweets
-
-{{< tweet user="kisbundas" id="1506815544552407041" >}}
-
-{{< tweet user="eevarjo" id="1440908213885579264" >}}
-
-{{< tweet user="ula_zapomnialam" id="1506273950195666955" >}}

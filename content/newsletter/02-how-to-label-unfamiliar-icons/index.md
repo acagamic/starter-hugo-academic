@@ -95,7 +95,3 @@ Here are some best practices for labeling unfamiliar icons in video game UIs:
 In closing, it's vital to video game UIs to have labels for new icons so that players from different cultures and with different levels of gaming experience can have a smooth and immersive experience. Developers can make user interfaces that are not only visually appealing but also accessible and open to everyone by including tooltips, giving customizable display modes, using clear and concise language, taking colour blindness into account, and testing with different user groups.
 
 If you enjoy this newsletter, the best compliment you could pay me would be to share it with others on Twitter (see sharing icons below).
-
-{{< tweet user="acagamic" id="1494747068916805634" >}}
-
-{{< tweet user="acagamic" id="1493267091444707331" >}}

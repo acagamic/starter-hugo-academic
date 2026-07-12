@@ -87,11 +87,3 @@ See if you can tease apart routine actions from unusual ones. Which rituals are 
 Keep in mind that you cannot observe everything. Narrow your observation focused on your research problem.
 
 Shoutout for this inspiration to Ciesielska, M., Boström, K. W., & Öhlander, M. (2018). Observation methods. In Qualitative methodologies in organization studies (pp. 33-52). Palgrave Macmillan, Cham.
-
-# Noteworthy Tweets
-
-{{< tweet user="acagamic" id="1496560008137424899" >}}
-
-{{< tweet user="acagamic" id="1497283776304586754" >}}
-
-{{< tweet user="acagamic" id="1489220387955220482" >}}
